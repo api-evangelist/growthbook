@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GrowthBook is an open source feature flagging and experimentation platform with a warehouse-native statistics engine.
+GrowthBook is an open source feature flagging and experimentation platform with a warehouse-native statistics engine. It enables product teams to ship features confidently by allowing them to run A/B tests, target releases, and analyze results using data they own. The platform offers a robust API for managing flags, experiments, and metrics, and integrates with modern data warehouses for real‑time analytics.
 
 **Areas:** Feature Flags · Experimentation · Open Source · A/B Testing · Analytics
 
@@ -72,7 +72,7 @@ GrowthBook is an open source feature flagging and experimentation platform with 
 
 Everything profiled for GrowthBook is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/growthbook/](https://apis.io/providers/growthbook/)** — or go straight to one of the APIs or properties below.
 
-### APIs (36)
+### APIs (51)
 
 - [GrowthBook AnalyticsExplorations API](https://apis.io/apis/growthbook/growthbook-analyticsexplorations-api/) — The AnalyticsExplorations API from GrowthBook — 3 operation(s) for analyticsexplorations.
 - [GrowthBook Archetypes API](https://apis.io/apis/growthbook/growthbook-archetypes-api/) — Archetypes allow you to simulate the result of targeting rules on pre-set user attributes
@@ -107,9 +107,24 @@ Everything profiled for GrowthBook is published on APIs.io rather than in this r
 - [GrowthBook Transform Copy API](https://apis.io/apis/growthbook/growthbook-transform-copy-api/) — The Transform Copy API from GrowthBook — 1 operation(s) for transform copy.
 - [GrowthBook Usage API](https://apis.io/apis/growthbook/growthbook-usage-api/) — Usage information for metrics in experiments.
 - [GrowthBook Visual Changesets API](https://apis.io/apis/growthbook/growthbook-visual-changesets-api/) — Groups of visual changes made by the visual editor to a single page
-- [GrowthBook Custom Fields API](https://apis.io/apis/growthbook/growthbook-custom-fields-api/) — The Custom Fields API from GrowthBook — 2 operation(s) for custom fields.
-- [GrowthBook Experiment Templates API](https://apis.io/apis/growthbook/growthbook-experiment-templates-api/) — The Experiment Templates API from GrowthBook — 3 operation(s) for experiment templates.
-- [GrowthBook Metric Groups API](https://apis.io/apis/growthbook/growthbook-metric-groups-api/) — The Metric Groups API from GrowthBook — 2 operation(s) for metric groups.
+- [GrowthBook Auto Runs API](https://apis.io/apis/growthbook/growthbook-autoruns-api/) — The AutoRuns API from GrowthBook — 3 operation(s) for autoruns.
+- [GrowthBook Config Revisions API](https://apis.io/apis/growthbook/growthbook-config-revisions-api/) — **Beta** — these endpoints are new and may change in backwards-incompatible ways. Draft revisions for configs, including value and schema edits, schema…
+- [GrowthBook Configs API](https://apis.io/apis/growthbook/growthbook-configs-api/) — **Beta** — these endpoints are new and may change in backwards-incompatible ways. Reusable, typed, inheritable JSON objects referenced from feature flag…
+- [GrowthBook Constant Revisions API](https://apis.io/apis/growthbook/growthbook-constant-revisions-api/) — **Beta** — these endpoints are new and may change in backwards-incompatible ways. Draft revisions for constants, including pending changes, approvals, and…
+- [GrowthBook Constants API](https://apis.io/apis/growthbook/growthbook-constants-api/) — **Beta** — these endpoints are new and may change in backwards-incompatible ways. Reusable named values referenced from feature flag values as `@const:key`…
+- [GrowthBook Contextual Bandit Queries API](https://apis.io/apis/growthbook/growthbook-contextualbanditqueries-api/) — The ContextualBanditQueries API from GrowthBook — 2 operation(s) for contextualbanditqueries.
+- [GrowthBook Contextual Bandits API](https://apis.io/apis/growthbook/growthbook-contextualbandits-api/) — The ContextualBandits API from GrowthBook — 15 operation(s) for contextualbandits.
+- [GrowthBook Custom Hooks API](https://apis.io/apis/growthbook/growthbook-custom-hooks-api/) — Sandboxed JavaScript validation hooks that run when features, configs, or their revisions are saved or published. Throwing an Error blocks the save;…
+- [GrowthBook Holdouts API](https://apis.io/apis/growthbook/growthbook-holdouts-api/) — Hold a share of traffic out of all experiments to measure their combined effect.
+- [GrowthBook Learnings API](https://apis.io/apis/growthbook/growthbook-learnings-api/) — Saved learnings captured across experiments, including AI-discovered patterns.
+- [GrowthBook Meta API](https://apis.io/apis/growthbook/growthbook-meta-api/) — Server metadata, including the running build's version and commit for version-skew checks.
+- [GrowthBook Populations API](https://apis.io/apis/growthbook/growthbook-populations-api/) — **Beta** — these endpoints are new and may change in backwards-incompatible ways. Populations define a set of units by the steps they must complete, such as…
+- [GrowthBook Releases API](https://apis.io/apis/growthbook/growthbook-releases-api/) — **Beta** — these endpoints are new and may change in backwards-incompatible ways. Coordinated multi-entity publishing: publish a set of revisions across…
+- [GrowthBook Reports API](https://apis.io/apis/growthbook/growthbook-reports-api/) — Custom analysis reports built on top of experiment snapshots. Reports let you re-run analysis with different metrics, date ranges, stats engines, and other…
+- [GrowthBook Saved Group Revisions API](https://apis.io/apis/growthbook/growthbook-saved-group-revisions-api/) — Draft revisions for saved groups, including pending changes, approvals, and lifecycle (publish, discard, revert). Most callers can interact with these…
+- [GrowthBook Custom Fields API](https://apis.io/apis/growthbook/growthbook-custom-fields-api/) — The Custom Fields API from GrowthBook, for custom fields.
+- [GrowthBook Experiment Templates API](https://apis.io/apis/growthbook/growthbook-experiment-templates-api/) — The Experiment Templates API from GrowthBook, for experiment templates.
+- [GrowthBook Metric Groups API](https://apis.io/apis/growthbook/growthbook-metric-groups-api/) — The Metric Groups API from GrowthBook, for metric groups.
 
 ### Published properties
 
@@ -125,7 +140,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Growthbook Agentic Access](https://apis.io/agentic-access/growthbook/growthbook-agentic-access/)
+- [GrowthBook Agentic Access](https://apis.io/agentic-access/growthbook/growthbook-agentic-access/)
+
+#### JSON Schema (112)
+
+The data models the API reads and writes.
+
+- [AggregatedFactTable](https://apis.io/schemas/growthbook/growthbook-aggregated-fact-table/)
+- [AggregatedTableRun](https://apis.io/schemas/growthbook/growthbook-aggregated-table-run/)
+- [AggregatedTableRunSummary](https://apis.io/schemas/growthbook/growthbook-aggregated-table-run-summary/)
+- [AnalyticsExploration](https://apis.io/schemas/growthbook/growthbook-analytics-exploration/)
+- [approvalFlows](https://apis.io/schemas/growthbook/growthbook-approval-flows/)
+- [Archetype](https://apis.io/schemas/growthbook/growthbook-archetype/)
+- [artifacts](https://apis.io/schemas/growthbook/growthbook-artifacts/)
+- [Attribute](https://apis.io/schemas/growthbook/growthbook-attribute/)
+- [AutoRun](https://apis.io/schemas/growthbook/growthbook-auto-run/)
+- [bypassedGates](https://apis.io/schemas/growthbook/growthbook-bypassed-gates/)
+- [checklistItems](https://apis.io/schemas/growthbook/growthbook-checklist-items/)
+- [checks](https://apis.io/schemas/growthbook/growthbook-checks/)
+- [CodeRef](https://apis.io/schemas/growthbook/growthbook-code-ref/)
+- [columns](https://apis.io/schemas/growthbook/growthbook-columns/)
+- [Config](https://apis.io/schemas/growthbook/growthbook-config/)
+- [ConfigRevision](https://apis.io/schemas/growthbook/growthbook-config-revision/)
+- [ConfigSchemaSource](https://apis.io/schemas/growthbook/growthbook-config-schema-source/)
+- [ConfigSchemaWarning](https://apis.io/schemas/growthbook/growthbook-config-schema-warning/)
+- [Confirmation](https://apis.io/schemas/growthbook/growthbook-confirmation/)
+- [conflicts](https://apis.io/schemas/growthbook/growthbook-conflicts/)
+- [Constant](https://apis.io/schemas/growthbook/growthbook-constant/)
+- [ConstantRevision](https://apis.io/schemas/growthbook/growthbook-constant-revision/)
+- [ConstantRevisionRef](https://apis.io/schemas/growthbook/growthbook-constant-revision-ref/)
+- [constants](https://apis.io/schemas/growthbook/growthbook-constants/)
+- [ContextualBandit](https://apis.io/schemas/growthbook/growthbook-contextual-bandit/)
+- …and 87 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Growthbook Context](https://apis.io/jsonld/growthbook/growthbook-context/)
 
 #### Collections (36)
 
@@ -158,31 +210,37 @@ Postman and Open Collection request collections.
 - [GrowthBook REST AnalyticsExplorations ramp-schedules API](https://apis.io/collections/growthbook/open-growthbook-ramp-schedules-api/)
 - …and 11 more published on APIs.io
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GrowthBook API Rules](https://apis.io/rules/growthbook/growthbook-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Growthbook Authentication](https://apis.io/security/growthbook/growthbook-authentication/)
-- [Growthbook Domain Security](https://apis.io/security/growthbook/growthbook-domain-security/)
-- [Growthbook Trust Center](https://apis.io/security/growthbook/growthbook-trust-center/)
+- [GrowthBook Authentication](https://apis.io/security/growthbook/growthbook-authentication/)
+- [GrowthBook Domain Security](https://apis.io/security/growthbook/growthbook-domain-security/)
+- [GrowthBook Trust Center](https://apis.io/security/growthbook/growthbook-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Growthbook Plans Pricing](https://apis.io/plans/growthbook/growthbook-plans-pricing/)
+- [GrowthBook Plans Pricing](https://apis.io/plans/growthbook/growthbook-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Growthbook Rate Limits](https://apis.io/rate-limits/growthbook/growthbook-rate-limits/)
+- [GrowthBook Rate Limits](https://apis.io/rate-limits/growthbook/growthbook-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Growthbook Finops](https://apis.io/finops/growthbook/growthbook-finops/)
+- [GrowthBook Finops](https://apis.io/finops/growthbook/growthbook-finops/)
 
 ## Where to find this API
 
@@ -190,23 +248,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.growthbook.io/)
 - [Documentation](https://docs.growthbook.io/api)
+- [Getting started](https://www.growthbook.io/get-started)
+- [Pricing](https://www.growthbook.io/pricing)
+- [Support](https://www.growthbook.io/support)
+- [Changelog](https://www.growthbook.io/tags/releases)
 - [Blog](https://www.growthbook.io/blog)
+- [Security](https://www.growthbook.io/platform/security)
+- [Compliance](https://www.growthbook.io/platform/security)
+- [Privacy policy](https://www.growthbook.io/legal/privacy-notice)
 - [GitHub](https://github.com/growthbook)
 
 ## API Evangelist rating
 
-**Kin Score 31.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 36.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 47.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 57.4 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 13.2 |
+| Access clarity | 14.9 |
 
-**Agent readiness 53.3** — agent-ready (gated down from agent-native)
+**Agent readiness 52.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -231,8 +296,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/growthbook/](https://apis.io/providers/growthbook/).
 
